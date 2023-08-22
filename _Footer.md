@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+* <!DOCTYPE html>
 <html>
 <head>
     <title>formoneregestration</title>
 </head>
-<body background="/storage/emulated/0/webdesign/wallpaper.jpg">
+<body background="![](/storage/emulated/0/webdesign/wallpaper.jpg)">
     <h1><b><marquee>WELCOME TO GWANDA HIGH SCHOOL REGISTRATION SIYE</marquee></b></h1>
     <p> Gwanda  high school is one of the top schools in Matsouth ,we serve the best including , academics ,sport,debate and skills</p>
     <br  />
